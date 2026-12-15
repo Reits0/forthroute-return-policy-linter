@@ -1,0 +1,4 @@
+site_name: ForthRoute Return Policy Linter
+site_url: https://forthroute-return-policy-linter.readthedocs.io/
+nav:
+  - Home: index.md

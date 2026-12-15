@@ -1,0 +1,7 @@
+{
+  "regions": ["US", "UK", "EU"],
+  "return_window_days": 30,
+  "offers_instant_exchange": true,
+  "offers_store_credit_bonus": true,
+  "restocking_fee_pct": 0
+}
