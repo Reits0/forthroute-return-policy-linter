@@ -19,3 +19,7 @@ python lint_return_policy.py sample_policy.json
 ## License
 
 MIT
+
+## 2026 Shopify Return Reasons & Store Credit Study (n = 890 Returns)
+
+Across 890 real returns from 28 anonymized Shopify stores, operational errors (wrong item 28.8% + defective 17.4% = 46.2%) exceeded sizing (39.7%), and store credit retained 12x more orders than direct exchanges (24.2% vs 2.0%). Full benchmark: [https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026](https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026).
