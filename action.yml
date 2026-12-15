@@ -1,0 +1,17 @@
+name: 'ForthRoute Ecommerce Return Policy Linter'
+description: 'Lint Shopify and EU/UK ecommerce return policy configs for 14-day withdrawal compliance and exchange incentives.'
+author: 'ForthRoute'
+branding:
+  icon: 'refresh-cw'
+  color: 'blue'
+inputs:
+  policy-json:
+    description: 'Path to JSON file containing return policy configuration'
+    required: false
+    default: 'sample_policy.json'
+runs:
+  using: 'composite'
+  steps:
+    - name: Run ForthRoute Ecommerce Return Policy Linter
+      shell: bash
+      run: python3 "${{ github.action_path }}/lint_return_policy.py" "${{ inputs.policy-json }}"

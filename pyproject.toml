@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forthroute-policy-linter"
+version = "1.0.0"
+description = "Lint Shopify and EU/UK ecommerce return policy configs for 14-day withdrawal compliance and exchange incentives."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "ForthRoute"}]
+keywords = ["ecommerce", "shopify", "ops", "cli"]
+
+[project.urls]
+Homepage = "https://forthroute.io/tools/return-rate-calculator"
+Documentation = "https://forthroute-return-policy-linter.readthedocs.io/en/latest/"
+Repository = "https://github.com/Reits0/forthroute-return-policy-linter"
+
+[project.scripts]
+forthroute-policy-linter = "lint_return_policy:main"
