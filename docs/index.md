@@ -31,3 +31,7 @@ python lint_return_policy.py sample_policy.json
 - [ForthRoute](https://forthroute.io) (Shopify returns, exchanges, and automated labels)
 - [Return Rate & Profit Impact Calculator](https://forthroute.io/tools/returns-cost-calculator)
 - [ForthRoute vs Loop Returns Comparison](https://forthroute.io/blog/loop-returns-alternatives)
+
+## 2026 Shopify Return Reasons & Store Credit Study (n = 890 Returns)
+
+Across 890 real returns from 28 anonymized Shopify stores, operational errors (wrong item 28.8% + defective 17.4% = 46.2%) exceeded sizing (39.7%), and store credit retained 12x more orders than direct exchanges (24.2% vs 2.0%). Full benchmark: [https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026](https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026).
