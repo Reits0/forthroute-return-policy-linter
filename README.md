@@ -14,7 +14,7 @@ python lint_return_policy.py sample_policy.json
 
 - [ForthRoute Shopify Returns](https://forthroute.io)
 - [Ecommerce Return Rate & Margin Calculator](https://forthroute.io/tools/returns-cost-calculator)
-- [ForthRoute vs Loop Returns](https://forthroute.io/compare/loop-returns)
+- [ForthRoute vs Loop Returns](https://forthroute.io/blog/loop-returns-alternatives)
 
 ## License
 
